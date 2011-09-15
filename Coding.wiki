@@ -20,7 +20,7 @@
    * then `private`/`protected` member functions
    * no rule where to define a `public typedef` in the class
  * all member variables are `private`/`public` (again exception e.g. `vec`, `matrix`)
- * maximum 1 line function implementation in class declaration, everything else moves to separate file or inline at end of header.
+ * maximum one-line-function implementation in class declaration, everything else moves to separate file or inline at end of header.
 
 ==naming in classes==
  * all member variables are in lower case and start with `_`
