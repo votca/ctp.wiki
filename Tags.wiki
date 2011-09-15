@@ -3,7 +3,7 @@
 == moo (jcalc) ==
 
  * *crgunit_type* -> segments
- * *ChargeUnitType* -> segment 
+ * *ChargeUnitType* -> segment
  * *posname* -> coordinates 
  * *orbname* -> orbitals 
  * *transorb* -> torbital
