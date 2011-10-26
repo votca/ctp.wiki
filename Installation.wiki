@@ -1,4 +1,5 @@
 #summary Sidebar for all pages
+#labels Featured
 
 = Using the build script =
 
