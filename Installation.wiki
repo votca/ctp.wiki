@@ -1,4 +1,4 @@
-#summary How to install VOTCA-CTP modules
+#summary Sidebar for all pages
 
 = Using the build script =
 
