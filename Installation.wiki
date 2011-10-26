@@ -1,4 +1,4 @@
-#summary Sidebar for all pages
+#summary installation instructions
 #labels Featured
 
 = Using the build script =
