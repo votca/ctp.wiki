@@ -15,3 +15,9 @@ chmod +x build.sh
 }}}
 
 If this does not work, please check the VOTCA-CSG [http://code.google.com/p/votca/wiki/Installing installation page] for required dependencies.
+
+If you get `certificate error` when running `build.sh`, add the following section to your `.hgrc` file:
+{{{
+[alias]
+clone = clone --insecure
+}}}
