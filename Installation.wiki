@@ -22,7 +22,7 @@ If you get `certificate error` when running `build.sh`, add the following sectio
 clone = clone --insecure
 }}}
 
-To ran the program, source the VOTCARC file, i.e. in bash
+To run the program, source the VOTCARC file, i.e. in bash
 {{{
 source ~/votca/bin/VOTCARC.bash
 }}}
