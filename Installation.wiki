@@ -34,7 +34,13 @@ source ~/votca/bin/VOTCARC.csh
 }}}
 
 =Dependencies=
-In Ubuntu, the following packages should be installed
+The following packages should be installed (Ubuntu)
 {{{
-sudo apt-get install mercurial cmake g++ libboost-program-options-dev libboost-serialization-dev libboost-filesystem-dev libexpat-dev libfftw3-dev libgsl0-dev gromacs-dev libsqlite3-dev txt2tags
+mercurial cmake g++ libboost-program-options-dev libboost-serialization-dev libboost-filesystem-dev libexpat-dev libfftw3-dev libgsl0-dev gromacs-dev libsqlite3-dev txt2tags
+}}}
+
+= Compiling the manual =
+To compile the manual you will need additionally (Ubuntu)
+{{{
+xfig inkscape gsfonts-X11 ghostscript texlive texlive-latex-extra texlive-humanities
 }}}
