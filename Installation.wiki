@@ -3,7 +3,7 @@
 
 = Using the build script =
 
-Installation is similar to the one used in the VOTCA-CSG project. In addition to tools and csg you will need to install kmc, moo, and ctp modules. Ideally the following bash script should do the job for you:
+Installation is similar to the one used in the VOTCA-CSG project. In addition to `tools` and `csg` you will need to install `kmc`, `moo`, and `ctp` modules. Ideally the following bash script should do the job for you:
 
 {{{
 prefix=~/votca
@@ -11,7 +11,7 @@ mkdir -p ${prefix}/src
 cd ${prefix}/src
 wget http://votca.googlecode.com/hg/build.sh
 chmod +x build.sh
-./build.sh --prefix ${prefix} --dev tools csg kmc moo ctp
+./build.sh --prefix ${prefix} --dev tools csg kmc moo ctp ctp-tutorial ctp-manual
 }}}
 
 If this does not work, please check the VOTCA-CSG [http://code.google.com/p/votca/wiki/Installing installation page] for required dependencies and workarounds.
@@ -45,3 +45,5 @@ To compile the manual you will need additionally (Ubuntu)
 {{{
 xfig inkscape gsfonts-X11 ghostscript texlive texlive-latex-extra texlive-humanities
 }}}
+
+To get the pdf file, source the VOTCARC file and run `make` in the `ctp-manual` folder.
