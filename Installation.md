@@ -1,6 +1,6 @@
 # Using the build script
 
-Installation is similar to the one used in the VOTCA-CSG project. In addition to `tools` and `csg` you will need to install `kmc`, `moo`, and `ctp` modules. Ideally the following bash script should do the job for you:
+Installation is similar to the one used in the VOTCA-CSG project (see [here](https://github.com/votca/csg/wiki/Installing)). In addition to `tools` and `csg` you will need to install `kmc`, `moo`, and `ctp` modules. Ideally the following bash script should do the job for you:
 
 ```
 prefix=~/votca
