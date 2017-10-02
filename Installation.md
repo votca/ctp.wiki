@@ -11,7 +11,7 @@ chmod +x build.sh
 ./build.sh --prefix ${prefix} --dev tools csg kmc moo ctp ctp-tutorials ctp-manual
 ```
 
-If this does not work, please check the VOTCA-CSG [installation page](http://code.google.com/p/votca/wiki/Installing) for required dependencies and workarounds.
+If this does not work, please check the VOTCA-CSG [installation page](https://github.com/votca/csg/wiki/Installing) for required dependencies and workarounds.
 
 # Running the program
 
